@@ -1,0 +1,23 @@
+uploads/*
+!uploads/.gitkeep
+!uploads/avatars/
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and test output
+vendor/
+.phpunit.result.cache
+
+# Logs and local runtime files
+.log
+.DS_Store
+*.log
+
+# Operating system files
+Thumbs.db
+Desktop.ini

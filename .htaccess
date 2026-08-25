@@ -1,0 +1,17 @@
+Options -Indexes
+
+RewriteEngine On
+RewriteRule ^login/?$ pages/login.php [L]
+RewriteRule ^register/?$ pages/register.php [L]
+RewriteRule ^logout/?$ pages/logout.php [L]
+RewriteRule ^dashboard/?$ pages/index.php [L]
+RewriteRule ^profile/?$ pages/profile.php [L]
+RewriteRule ^documents/?$ pages/documents.php [L]
+RewriteRule ^payslip/?$ pages/payslip.php [L]
+RewriteRule ^announcements/?$ pages/announcements.php [L]
+RewriteRule ^change-request/?$ pages/change_request.php [L]
+RewriteRule ^upload/?$ pages/upload.php [L]
+RewriteRule ^file-viewer/?$ pages/file_viewer.php [L]
+RewriteRule ^admin-dashboard/?$ admin/dashboard.php [L]
+RewriteRule ^admin-announcements/?$ admin/announcements.php [L]
+RewriteRule ^employees/?$ employees/create.php [L]
